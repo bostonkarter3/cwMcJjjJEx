@@ -1,0 +1,14 @@
+import random
+
+def generate_random_numbers(n):
+    return [random.randint(1, 100) for _ in range(n)]
+
+def main():
+    n = random.randint(10, 20)
+    random_numbers = generate_random_numbers(n)
+
+    print(f"Generated {n} random numbers:")
+    print(random_numbers)
+
+if __name__ == "__main__":
+    main()
